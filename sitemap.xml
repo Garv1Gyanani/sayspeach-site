@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sayspeech.upfora.in/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sayspeech.upfora.in/assets/og-sayspeech.jpg</image:loc>
+      <image:title>SaySpeech — AI Text to Speech &amp; Book Reader by UPFORA</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sayspeech.upfora.in/assets/screenshots/01-home-studio.jpg</image:loc>
+      <image:title>SaySpeech Text to Speech Studio Home Screen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sayspeech.upfora.in/assets/screenshots/03-read-listen.jpg</image:loc>
+      <image:title>SaySpeech PDF and EPUB Read Aloud Book Reader</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://sayspeech.upfora.in/assets/screenshots/04-ai-voices.jpg</image:loc>
+      <image:title>SaySpeech 300+ Natural AI Voices Catalog</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sayspeech.upfora.in/pdf-to-audio.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sayspeech.upfora.in/hindi-text-to-speech.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sayspeech.upfora.in/text-to-mp3.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sayspeech.upfora.in/privacy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://sayspeech.upfora.in/delete-account.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

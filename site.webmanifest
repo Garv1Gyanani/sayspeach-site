@@ -1,0 +1,16 @@
+{
+  "name": "SaySpeech: Text to Speech TTS",
+  "short_name": "SaySpeech",
+  "description": "Turn text, PDFs & EPUB books into natural AI speech with 300+ voices and MP3 export.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f6",
+  "theme_color": "#faf8f6",
+  "icons": [
+    {
+      "src": "/assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

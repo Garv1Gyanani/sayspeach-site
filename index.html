@@ -3,131 +3,993 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SaySpeech — AI Text to Speech &amp; Book Reader | UPFORA</title>
-  <meta name="description" content="Turn any text, PDF, EPUB, or document into natural spoken audio with SaySpeech by UPFORA." />
-  <link rel="icon" type="image/png" href="favicon.png" />
+  <title>SaySpeech — Free AI Text to Speech &amp; PDF Reader | UPFORA</title>
+  <meta name="description" content="Turn text, PDFs, EPUB books &amp; study notes into natural AI speech on Android. 300+ lifelike voices in 50+ languages, Guest Mode &amp; MP3 export." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#faf8f6" />
+  <meta name="author" content="UPFORA" />
+  <link rel="canonical" href="https://sayspeech.upfora.in/" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/app-icon-512.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <!-- Open Graph / Social Previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SaySpeech by UPFORA" />
+  <meta property="og:title" content="SaySpeech — Free AI Text to Speech &amp; PDF/EPUB Reader" />
+  <meta property="og:description" content="Listen to text, PDFs, EPUB books &amp; study notes with 300+ natural AI voices in 50+ languages. Instant Guest Mode &amp; on-device MP3 export." />
+  <meta property="og:url" content="https://sayspeech.upfora.in/" />
+  <meta property="og:image" content="https://sayspeech.upfora.in/assets/og-sayspeech.jpg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="500" />
+  <meta property="og:image:alt" content="SaySpeech Text to Speech Studio and Book Reader mobile app showcase" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SaySpeech — Free AI Text to Speech &amp; PDF/EPUB Reader" />
+  <meta name="twitter:description" content="Turn text, PDFs &amp; EPUB books into natural AI speech with 300+ voices in 50+ languages and MP3 export." />
+  <meta name="twitter:image" content="https://sayspeech.upfora.in/assets/og-sayspeech.jpg" />
+
+  <!-- Typography (Matching UPFORA Design System) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <!-- Structured Data: SoftwareApplication + Organization + WebSite + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.upfora.in/#organization",
+        "name": "UPFORA",
+        "url": "https://www.upfora.in/",
+        "email": "garvgyanani@upfora.in",
+        "logo": "https://sayspeech.upfora.in/assets/app-icon-512.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://sayspeech.upfora.in/#website",
+        "name": "SaySpeech by UPFORA",
+        "url": "https://sayspeech.upfora.in/",
+        "publisher": { "@id": "https://www.upfora.in/#organization" }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://sayspeech.upfora.in/#app",
+        "name": "SaySpeech: Text to Speech TTS",
+        "alternateName": "SaySpeech",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Android",
+        "softwareVersion": "1.0.1",
+        "url": "https://sayspeech.upfora.in/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.upfora.sayspeech",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.upfora.sayspeech",
+        "image": "https://sayspeech.upfora.in/assets/app-icon-512.png",
+        "screenshot": [
+          "https://sayspeech.upfora.in/assets/screenshots/01-home-studio.jpg",
+          "https://sayspeech.upfora.in/assets/screenshots/02-import-books.jpg",
+          "https://sayspeech.upfora.in/assets/screenshots/03-read-listen.jpg",
+          "https://sayspeech.upfora.in/assets/screenshots/04-ai-voices.jpg",
+          "https://sayspeech.upfora.in/assets/screenshots/05-speech-blocks.jpg",
+          "https://sayspeech.upfora.in/assets/screenshots/06-fine-tune-audio.jpg"
+        ],
+        "description": "Turn text, PDFs, EPUB books, and study notes into natural AI speech with 300+ neural voices across 50+ languages, live reading highlights, Guest Mode, and on-device MP3 export.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "ratingCount": "4",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "publisher": { "@id": "https://www.upfora.in/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://sayspeech.upfora.in/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which document formats can SaySpeech read aloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SaySpeech imports PDF, EPUB, TXT, and Markdown (MD) files directly from your Android device. It automatically detects chapters, cleans formatting, highlights text as it speaks, and remembers your reading position."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is SaySpeech free to use and do I need to create an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. SaySpeech is free on Google Play and includes Guest Mode so you can start previewing voices, importing PDFs or EPUBs, and generating MP3s immediately without creating an account. Optional Email or Google sign-in is available anytime in Profile."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many languages and voices are included in SaySpeech?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SaySpeech includes 300+ natural male and female neural voices across 50+ languages and regional accents, including English (US, UK, India, Australia), Hindi, Spanish, Portuguese, Arabic, French, German, Japanese, Korean, and Indonesian."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I export generated speech as an MP3 file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. In Text to Speech Studio you can write or paste scripts across multiple speech blocks, customize speed, pitch, and volume, merge blocks into a single MP3 file, and share or export it directly to other apps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my imported books, PDFs, and MP3 files kept private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your imported library, custom book covers, reading progress, and saved MP3 files stay stored locally on your device. An active internet connection is used to transmit the text being spoken to an online voice service to synthesize audio in real time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I open PDFs or share text directly to SaySpeech from other Android apps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Starting in version 1.0.1, you can tap Open with SaySpeech on PDF, EPUB, TXT, or Markdown files from Files, WhatsApp, or email—or share selected text straight from your browser into SaySpeech Studio."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does SaySpeech adjust reading speed, pitch, and volume?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can fine-tune speech speed, pitch, and volume before synthesis and also adjust live playback speed inside both the Book Reader and Projects player."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I contact support or delete my SaySpeech account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can email UPFORA support anytime at garvgyanani@upfora.in or submit an account deletion request through our Delete Account page at sayspeech.upfora.in/delete-account.html."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap nav-bar">
-      <a class="brand" href="index.html">
-        <img src="assets/sayspeech_mascot.png" alt="SaySpeech mascot" />
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Fixed Floating Navbar (UPFORA Signature) -->
+  <header class="nav-wrap">
+    <nav id="mainNav" class="main-nav" aria-label="Primary navigation">
+      <a class="brand-link" href="/">
+        <img class="brand-icon" src="/assets/app-icon-512.png" alt="SaySpeech app icon" width="32" height="32" />
         <span>SaySpeech</span>
-        <span class="sub">UPFORA</span>
+        <span class="brand-pill">by UPFORA</span>
       </a>
-      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primaryNav">Menu</button>
-      <nav id="primaryNav" class="links" data-nav-links aria-label="Primary navigation">
+
+      <div class="nav-links">
         <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#use-cases">Use Cases</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#reviews">Reviews</a>
         <a href="#faq">FAQ</a>
-        <a href="mailto:support@upfora.com">Contact</a>
-      </nav>
+      </div>
+
+      <div class="nav-actions">
+        <a class="btn btn-nav" href="https://play.google.com/store/apps/details?id=com.upfora.sayspeech" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+          Get on Google Play
+        </a>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile menu">
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#use-cases">Use Cases</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="/privacy.html">Privacy &amp; Terms</a>
+      <a class="btn btn-primary btn-sm" style="margin-top:6px" href="https://play.google.com/store/apps/details?id=com.upfora.sayspeech" target="_blank" rel="noopener noreferrer">Download on Google Play</a>
     </div>
   </header>
 
-  <main class="wrap">
+  <main>
+    <!-- Hero Section -->
     <section class="hero">
-      <div class="hero-grid">
-        <div>
-          <span class="pill">AI Text-to-Speech &amp; Book Reader</span>
-          <h1>Turn text, PDFs, and books into <span class="accent">natural speech</span>.</h1>
-          <p class="lead">
-            SaySpeech lets you listen to articles, scripts, PDFs, EPUBs, and plain-text books with expressive neural voices, adjustable speed and pitch, and on-device MP3 exports.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="#features">Explore Features</a>
-            <a class="btn btn-secondary" href="mailto:support@upfora.com">Contact Support</a>
+      <div class="hero-blob-left" aria-hidden="true"></div>
+      <div class="hero-blob-right" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Live on Google Play &middot; 300+ Neural Voices &middot; Free Guest Mode</span>
+        </div>
+
+        <h1>
+          Turn Text, PDFs &amp; Books
+          <span class="serif-accent">Into Natural Speech</span>
+        </h1>
+
+        <p class="hero-sub">
+          Listen to PDFs, EPUB ebooks, study notes, and scripts with 300+ lifelike AI voices across 50+ languages — with live text highlighting, multi-block studio controls, and instant on-device MP3 export.
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.upfora.sayspeech" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+            Download Free on Google Play
+          </a>
+          <a class="btn btn-secondary" href="#screenshots">Explore App Screenshots</a>
+        </div>
+
+        <div class="hero-strip">
+          <div class="hero-strip-label">BUILT FOR LISTENERS, STUDENTS &amp; MULTILINGUAL READERS</div>
+          <div class="hero-strip-items">
+            <span>PDF &amp; EPUB Reader</span>
+            <span class="hero-strip-sep">&middot;</span>
+            <span>300+ AI Voices</span>
+            <span class="hero-strip-sep">&middot;</span>
+            <span>50+ Languages</span>
+            <span class="hero-strip-sep">&middot;</span>
+            <span>Speech Blocks Studio</span>
+            <span class="hero-strip-sep">&middot;</span>
+            <span>Local MP3 Export</span>
           </div>
         </div>
-        <div class="hero-card">
-          <img src="assets/sayspeech_mascot.png" alt="SaySpeech penguin mascot wearing headphones" />
-          <h2>SaySpeech Studio</h2>
-          <p>Natural Voices &amp; Book Reader<br />by UPFORA</p>
+      </div>
+
+      <!-- Featured 3-Screen Play Store Preview Fan -->
+      <div class="hero-showcase-fan">
+        <button type="button" class="hero-phone-card" data-lightbox-src="/assets/screenshots/02-import-books.jpg" data-lightbox-caption="Import Books &amp; Files — PDF, EPUB, TXT &amp; Markdown">
+          <img src="/assets/screenshots/02-import-books.jpg" alt="SaySpeech Import Books and Files screen supporting PDF, EPUB, TXT, and Markdown documents" width="760" height="1350" />
+        </button>
+        <button type="button" class="hero-phone-card featured" data-lightbox-src="/assets/screenshots/01-home-studio.jpg" data-lightbox-caption="SaySpeech Text to Speech Studio — Home Screen">
+          <img src="/assets/screenshots/01-home-studio.jpg" alt="SaySpeech Text to Speech Studio home screen with Create Speech, Import File, and My Projects" width="760" height="1350" fetchpriority="high" />
+        </button>
+        <button type="button" class="hero-phone-card" data-lightbox-src="/assets/screenshots/03-read-listen.jpg" data-lightbox-caption="Read &amp; Listen Together — Synchronized Book Reader">
+          <img src="/assets/screenshots/03-read-listen.jpg" alt="SaySpeech Book Reader highlighting sentences live while reading aloud with audio playback controls" width="760" height="1350" />
+        </button>
+      </div>
+    </section>
+
+    <!-- Interactive Feature Tabs (UPFORA Signature #offerings) -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Inside SaySpeech</span>
+          <h2>One Studio for Reading &amp; Natural AI Speech</h2>
+          <p>Switch seamlessly between reading imported PDF or EPUB books aloud and crafting multi-block spoken audio — all stored privately on your phone.</p>
+        </div>
+
+        <div data-tabs>
+          <div class="seg-track-wrap reveal">
+            <div class="seg-track" role="tablist" aria-label="SaySpeech core features">
+              <button type="button" class="seg-btn active" role="tab" aria-selected="true" data-tab-target="reader">Book Reader</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-tab-target="voices">300+ AI Voices</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-tab-target="studio">Speech Studio</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-tab-target="controls">Audio Controls</button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false" data-tab-target="library">Library &amp; MP3</button>
+            </div>
+          </div>
+
+          <!-- Panel 1: Book Reader -->
+          <div class="showcase-card reveal" data-tab-panel="reader" role="tabpanel">
+            <div class="showcase-copy">
+              <span class="tag-chip">PDF &middot; EPUB &middot; TXT &middot; Markdown</span>
+              <h3>Turn long PDFs and ebooks into clean, synchronized audio</h3>
+              <p>Import textbooks, research papers, or novels straight from your phone or tap "Open with SaySpeech" from another app. SaySpeech repairs awkward PDF line breaks, splits chapters automatically, and follows along sentence by sentence.</p>
+              <ul class="check-list">
+                <li><span class="check-icon">&#10003;</span><span>Smart chapter detection with clean, readable paragraphs and custom book covers</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Live text highlighting synchronized to every spoken sentence</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Persistent in-app mini-player and automatic reading-position restore across sessions</span></li>
+              </ul>
+              <a class="btn btn-primary btn-sm" href="/pdf-to-audio.html">Explore PDF &amp; EPUB Reader &rarr;</a>
+            </div>
+            <div class="showcase-frame">
+              <div class="frame-bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span class="frame-url">reader.sayspeech</span>
+                <span class="frame-badge">Live Highlight</span>
+              </div>
+              <button type="button" class="showcase-screen" data-lightbox-src="/assets/screenshots/03-read-listen.jpg" data-lightbox-caption="Read &amp; Listen Together — Live Sentence Highlighting">
+                <img src="/assets/screenshots/03-read-listen.jpg" alt="SaySpeech Read and Listen Together screen highlighting paragraphs during playback" width="760" height="1350" loading="lazy" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Panel 2: Voices -->
+          <div class="showcase-card" data-tab-panel="voices" role="tabpanel" hidden>
+            <div class="showcase-copy">
+              <span class="tag-chip">50+ Languages &middot; Male &amp; Female</span>
+              <h3>300+ lifelike neural voices across regional accents</h3>
+              <p>Skip robotic system synthesizers. Search, filter by language or gender, preview any voice in one tap, and set your favorite default narrator for both Studio scripts and Book Reader.</p>
+              <ul class="check-list">
+                <li><span class="check-icon">&#10003;</span><span>English (US, UK, India, Australia), Hindi, Spanish, Portuguese, Arabic, French, German &amp; more</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Instant one-tap voice audio previews before generating long documents</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Clean language chips and quick voice switching right inside the reader</span></li>
+              </ul>
+              <a class="btn btn-primary btn-sm" href="/hindi-text-to-speech.html">Explore 50+ Voice Languages &rarr;</a>
+            </div>
+            <div class="showcase-frame">
+              <div class="frame-bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span class="frame-url">voices.sayspeech</span>
+                <span class="frame-badge">300+ Voices</span>
+              </div>
+              <button type="button" class="showcase-screen" data-lightbox-src="/assets/screenshots/04-ai-voices.jpg" data-lightbox-caption="300+ Natural AI Voices — Filter by Language &amp; Gender">
+                <img src="/assets/screenshots/04-ai-voices.jpg" alt="SaySpeech Voice Catalog listing 300+ natural male and female neural AI voices" width="760" height="1350" loading="lazy" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Panel 3: Studio -->
+          <div class="showcase-card" data-tab-panel="studio" role="tabpanel" hidden>
+            <div class="showcase-copy">
+              <span class="tag-chip">Multi-Block Script Editor</span>
+              <h3>Write, organize, and merge speech blocks into one MP3</h3>
+              <p>Break long notes, study scripts, or articles into structured speech blocks. Edit or regenerate any individual block without redoing the whole project, then export everything as a clean merged MP3.</p>
+              <ul class="check-list">
+                <li><span class="check-icon">&#10003;</span><span>Paste text or share selected web text directly from Chrome into SaySpeech Studio</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Mix different voices across blocks and preview continuously with Play All</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Export a single block, selected blocks, or your entire project as one MP3 file</span></li>
+              </ul>
+              <a class="btn btn-primary btn-sm" href="/text-to-mp3.html">Explore Text-to-MP3 Studio &rarr;</a>
+            </div>
+            <div class="showcase-frame">
+              <div class="frame-bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span class="frame-url">studio.sayspeech</span>
+                <span class="frame-badge">MP3 Merge</span>
+              </div>
+              <button type="button" class="showcase-screen" data-lightbox-src="/assets/screenshots/05-speech-blocks.jpg" data-lightbox-caption="Create Natural Speech in Seconds — Multi-Block Studio">
+                <img src="/assets/screenshots/05-speech-blocks.jpg" alt="SaySpeech Text to Speech Studio screen with multi-block script editing and MP3 export" width="760" height="1350" loading="lazy" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Panel 4: Fine-Tune Controls -->
+          <div class="showcase-card" data-tab-panel="controls" role="tabpanel" hidden>
+            <div class="showcase-copy">
+              <span class="tag-chip">Speed &middot; Pitch &middot; Volume</span>
+              <h3>Fine-tune delivery to match how you listen best</h3>
+              <p>Dial in exact speaking rate, vocal pitch, and output volume before generating audio — and scrub playback speed effortlessly whether you are speeding through study notes or enjoying a novel slowly.</p>
+              <ul class="check-list">
+                <li><span class="check-icon">&#10003;</span><span>Granular generation controls for voice rate, pitch (Hz), and volume</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Real-time playback speed selector inside Book Reader and Projects</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Saved preferences automatically carry over across your sessions</span></li>
+              </ul>
+              <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.upfora.sayspeech" target="_blank" rel="noopener noreferrer">Try on Android &rarr;</a>
+            </div>
+            <div class="showcase-frame">
+              <div class="frame-bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span class="frame-url">tuning.sayspeech</span>
+                <span class="frame-badge">Custom Tuning</span>
+              </div>
+              <button type="button" class="showcase-screen" data-lightbox-src="/assets/screenshots/06-fine-tune-audio.jpg" data-lightbox-caption="Fine-Tune Your Audio — Speed, Pitch &amp; Volume Controls">
+                <img src="/assets/screenshots/06-fine-tune-audio.jpg" alt="SaySpeech audio settings panel for tuning voice speed, pitch, and volume" width="760" height="1350" loading="lazy" />
+              </button>
+            </div>
+          </div>
+
+          <!-- Panel 5: Library & MP3 -->
+          <div class="showcase-card" data-tab-panel="library" role="tabpanel" hidden>
+            <div class="showcase-copy">
+              <span class="tag-chip">On-Device Storage &middot; Privacy-First</span>
+              <h3>Your imported books and MP3 library stay on your device</h3>
+              <p>Rename, bookmark, search, and scrub through every saved audio creation in one clean local library — then share MP3 files to WhatsApp, Drive, or any app whenever you need them.</p>
+              <ul class="check-list">
+                <li><span class="check-icon">&#10003;</span><span>All imported PDFs, EPUBs, covers, and MP3 files remain in your device's local storage</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Full search, Saved/History tabs, inline audio seeker, and one-tap rename</span></li>
+                <li><span class="check-icon">&#10003;</span><span>Instant Android share sheet export for every MP3 creation</span></li>
+              </ul>
+              <a class="btn btn-primary btn-sm" href="/privacy.html">Read Our Privacy Policy &rarr;</a>
+            </div>
+            <div class="showcase-frame">
+              <div class="frame-bar">
+                <div class="frame-dots"><span></span><span></span><span></span></div>
+                <span class="frame-url">library.sayspeech</span>
+                <span class="frame-badge">On-Device</span>
+              </div>
+              <button type="button" class="showcase-screen" data-lightbox-src="/assets/screenshots/02-import-books.jpg" data-lightbox-caption="Import Books &amp; Files — Local On-Device Library">
+                <img src="/assets/screenshots/02-import-books.jpg" alt="SaySpeech Books and Files library showing imported PDFs, EPUBs, and reading progress" width="760" height="1350" loading="lazy" />
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="features" class="section-block">
-      <div class="section-head">
-        <h2>Everything you need to listen and create</h2>
-        <p>Built for effortless reading, crisp voiceovers, and smooth playback.</p>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <span class="tag">Speech Studio</span>
-          <h3>Neural Text-to-Speech</h3>
-          <p>Paste scripts, notes, or articles and generate clear, natural-sounding voiceovers with fine-grained speed, pitch, and volume controls.</p>
-        </article>
-        <article class="card">
-          <span class="tag">Book Reader</span>
-          <h3>PDF, EPUB, TXT &amp; MD</h3>
-          <p>Import your documents and ebooks, browse chapters, and listen continuously with automatic reading progress saved on your device.</p>
-        </article>
-        <article class="card">
-          <span class="tag">Voices</span>
-          <h3>Curated Voice Catalog</h3>
-          <p>Preview and switch between neural voices across multiple languages and accents to match your content style.</p>
-        </article>
-        <article class="card">
-          <span class="tag">Studio Exports</span>
-          <h3>Instant MP3 Projects</h3>
-          <p>Save your generated speech locally as MP3 projects and play, manage, or share your audio creations anytime.</p>
-        </article>
+    <!-- All 6 Official Play Store Screenshots Gallery -->
+    <section id="screenshots" class="section section-white">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">App Screenshots</span>
+          <h2>See SaySpeech in Action on Android</h2>
+          <p>Tap any screenshot from our live Google Play Store listing to inspect the interface up close.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <article class="shot-card">
+            <button type="button" class="shot-img-btn" data-lightbox-src="/assets/screenshots/01-home-studio.jpg" data-lightbox-caption="1 / 6 — Text to Speech Studio Home">
+              <img src="/assets/screenshots/01-home-studio.jpg" alt="SaySpeech screenshot 1: Text to Speech Studio home dashboard on Android" width="760" height="1350" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3>Text to Speech Studio</h3>
+              <p>Jump straight into speech creation, book imports, saved projects, and listening history.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-img-btn" data-lightbox-src="/assets/screenshots/02-import-books.jpg" data-lightbox-caption="2 / 6 — Import Books &amp; Files">
+              <img src="/assets/screenshots/02-import-books.jpg" alt="SaySpeech screenshot 2: Import PDF, EPUB, TXT, and Markdown books and files" width="760" height="1350" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3>Import Books &amp; Files</h3>
+              <p>Load PDF, EPUB, TXT, and Markdown files locally with custom covers and saved progress.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-img-btn" data-lightbox-src="/assets/screenshots/03-read-listen.jpg" data-lightbox-caption="3 / 6 — Read &amp; Listen Together">
+              <img src="/assets/screenshots/03-read-listen.jpg" alt="SaySpeech screenshot 3: Read aloud book viewer with synchronized text highlighting" width="760" height="1350" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3>Read &amp; Listen Together</h3>
+              <p>Follow along with clean chapter navigation, live highlighting, and continuous playback.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-img-btn" data-lightbox-src="/assets/screenshots/04-ai-voices.jpg" data-lightbox-caption="4 / 6 — 300+ Natural AI Voices">
+              <img src="/assets/screenshots/04-ai-voices.jpg" alt="SaySpeech screenshot 4: 300+ natural AI neural voices across 50+ languages" width="760" height="1350" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3>300+ Natural AI Voices</h3>
+              <p>Browse and preview lifelike male and female voices in English, Hindi, Spanish, Portuguese &amp; more.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-img-btn" data-lightbox-src="/assets/screenshots/05-speech-blocks.jpg" data-lightbox-caption="5 / 6 — Create Natural Speech in Seconds">
+              <img src="/assets/screenshots/05-speech-blocks.jpg" alt="SaySpeech screenshot 5: Multi-block text to speech editor with MP3 export" width="760" height="1350" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3>Create Speech in Seconds</h3>
+              <p>Structure scripts into editable speech blocks and export combined MP3 files anytime.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-img-btn" data-lightbox-src="/assets/screenshots/06-fine-tune-audio.jpg" data-lightbox-caption="6 / 6 — Fine-Tune Your Audio">
+              <img src="/assets/screenshots/06-fine-tune-audio.jpg" alt="SaySpeech screenshot 6: Voice speed, pitch, and volume fine-tuning controls" width="760" height="1350" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3>Fine-Tune Your Audio</h3>
+              <p>Customize speaking rate, pitch, volume, and default playback speed for effortless listening.</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="faq" class="section-block">
-      <div class="section-head">
-        <h2>Frequently asked questions</h2>
-        <p>Quick answers about SaySpeech features and formats.</p>
-      </div>
+    <!-- Numbered Use Cases (UPFORA Signature #industries) -->
+    <section id="use-cases" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Built for Real Workflows</span>
+          <h2>How People Listen Every Day</h2>
+          <p>Whether you are preparing for exams, commuting with an ebook, or practicing a new language, SaySpeech adapts to how you read.</p>
+        </div>
 
-      <div class="faq-item">
-        <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-1">
-          <span>Which document formats can I import?</span>
-          <span class="icon">+</span>
-        </button>
-        <div id="faq-1" class="faq-body" hidden>
-          SaySpeech supports PDF, EPUB, TXT, and Markdown (MD) files so you can listen to ebooks, study notes, and articles hands-free.
+        <div class="usecase-card reveal" data-tabs>
+          <div class="usecase-nav" role="tablist" aria-label="Use cases">
+            <button type="button" class="usecase-btn active" role="tab" aria-selected="true" data-tab-target="uc-students">
+              <span class="usecase-num">01</span><span>Students &amp; Exam Prep</span>
+            </button>
+            <button type="button" class="usecase-btn" role="tab" aria-selected="false" data-tab-target="uc-readers">
+              <span class="usecase-num">02</span><span>Commuters &amp; Bookworms</span>
+            </button>
+            <button type="button" class="usecase-btn" role="tab" aria-selected="false" data-tab-target="uc-languages">
+              <span class="usecase-num">03</span><span>Language Learners</span>
+            </button>
+            <button type="button" class="usecase-btn" role="tab" aria-selected="false" data-tab-target="uc-focus">
+              <span class="usecase-num">04</span><span>Focus &amp; Eye-Strain Relief</span>
+            </button>
+            <button type="button" class="usecase-btn" role="tab" aria-selected="false" data-tab-target="uc-notes">
+              <span class="usecase-num">05</span><span>Writers &amp; Note Listeners</span>
+            </button>
+          </div>
+
+          <div>
+            <div class="usecase-detail" data-tab-panel="uc-students" role="tabpanel">
+              <h3>Listen through heavy PDFs and lecture notes faster</h3>
+              <p>Import chapter PDFs, Markdown summaries, or study guides and listen while walking or revising — with synchronized highlighting to strengthen recall.</p>
+              <div class="usecase-pills">
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Open study PDFs directly from WhatsApp or Files</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Speed up playback to 1.5x–2.0x for quick revision</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Jump to any chapter or paragraph in one tap</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Export key summaries as local MP3 audio notes</span></div>
+              </div>
+            </div>
+
+            <div class="usecase-detail" data-tab-panel="uc-readers" role="tabpanel" hidden>
+              <h3>Turn your personal EPUB and PDF library into audiobooks</h3>
+              <p>Keep your reading habit alive on daily commutes, walks, or chores. SaySpeech extracts book covers, organizes chapters, and remembers your exact line.</p>
+              <div class="usecase-pills">
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Full EPUB, PDF, TXT &amp; Markdown book support</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Persistent mini-player across tabs inside the app</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Resume right where you paused on relaunch</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Customize book covers from your photo gallery</span></div>
+              </div>
+            </div>
+
+            <div class="usecase-detail" data-tab-panel="uc-languages" role="tabpanel" hidden>
+              <h3>Hear clear native pronunciation across 50+ languages</h3>
+              <p>Practice listening comprehension in English (US, UK, India, Australia), Hindi, Spanish, Portuguese, French, German, Arabic, Japanese, Korean, and more.</p>
+              <div class="usecase-pills">
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Slow down speaking speed for tricky vocabulary</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Switch effortlessly between regional accents</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Read along visually while listening to phrasing</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Save dialogue practice blocks as reusable MP3s</span></div>
+              </div>
+            </div>
+
+            <div class="usecase-detail" data-tab-panel="uc-focus" role="tabpanel" hidden>
+              <h3>Rest your eyes without falling behind on long reading</h3>
+              <p>Long screens and dense documents cause fatigue fast. Pair crisp neural audio with calm typography and sentence-by-sentence tracking to stay locked in.</p>
+              <div class="usecase-pills">
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Warm, low-glare reading interface designed for comfort</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Active sentence highlight keeps eyes anchored</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Clean text parsing strips cluttered PDF line breaks</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Instant Guest Mode with zero onboarding clutter</span></div>
+              </div>
+            </div>
+
+            <div class="usecase-detail" data-tab-panel="uc-notes" role="tabpanel" hidden>
+              <h3>Proofread drafts and turn written notes into clean MP3s</h3>
+              <p>Hearing your own writing spoken aloud instantly exposes awkward phrasing. Organize scripts block by block, adjust tone and pace, and export one clean MP3.</p>
+              <div class="usecase-pills">
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Edit or regenerate any single block in place</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Share text from Chrome or notes apps straight to Studio</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Bookmark, rename &amp; search past audio creations</span></div>
+                <div class="usecase-pill"><span class="check-icon">&#10003;</span><span>Merge all or selected blocks into a single MP3 file</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric Bento Benefits Grid (UPFORA Signature #benefits) -->
+    <section class="section">
+      <div class="container-md">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why SaySpeech</span>
+          <h2>Fast. Private. Built Without Friction.</h2>
+          <p>Engineered by UPFORA to feel light, clean, and dependable from your very first tap.</p>
+        </div>
+
+        <div class="bento-grid reveal">
+          <article class="bento-card span-2">
+            <div class="icon-chip green" aria-hidden="true">&#128274;</div>
+            <h3>Privacy-First On-Device Library</h3>
+            <p>Your imported PDFs, EPUBs, custom book covers, reading progress, and saved MP3 creations stay stored right on your Android device — never sold to advertisers or used to train AI models. An internet connection is only used to send the text being spoken to an online voice service to synthesize audio in real time.</p>
+          </article>
+
+          <article class="bento-card dark">
+            <div class="icon-chip dark-green" aria-hidden="true">&#9889;</div>
+            <span class="dark-badge">Instant Start</span>
+            <h3>Zero Login Wall — Guest Mode Included</h3>
+            <p>Open SaySpeech and hear natural AI voices immediately. No forced account creation just to try a voice or listen to your PDF. Sign in optionally anytime from Profile.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="icon-chip blue" aria-hidden="true">&#127760;</div>
+            <h3>300+ Neural Voices</h3>
+            <p>Natural male and female voices across 50+ languages including English, Hindi, Spanish, Portuguese, Arabic, French, and German.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="icon-chip amber" aria-hidden="true">&#128214;</div>
+            <h3>Smart PDF &amp; EPUB Parsing</h3>
+            <p>Geometric PDF text reconstruction and EPUB spine parsing fix broken drop-caps, headers, and jagged line breaks automatically.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="icon-chip purple" aria-hidden="true">&#127925;</div>
+            <h3>One-Tap MP3 Export</h3>
+            <p>Save audio creations locally, scrub playback with live speed controls, and share MP3 files to any app on your phone.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Step Alternating Vertical Timeline (UPFORA Signature #how-it-works) -->
+    <section id="how-it-works" class="section">
+      <div class="container-md">
+        <div class="section-head reveal">
+          <span class="eyebrow">How It Works</span>
+          <h2>From Document to Natural Audio in Seconds</h2>
+          <p>Four simple steps — no complex setup, no steep learning curve.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-row left">
+            <article class="timeline-card" style="--step-accent:#5b8dd9">
+              <h3>Import a File or Paste Text</h3>
+              <p>Choose any PDF, EPUB, TXT, or Markdown file from your phone, open it straight from WhatsApp or Files, or paste a script directly into Speech Studio.</p>
+            </article>
+            <div class="timeline-badge">01</div>
+          </div>
+
+          <div class="timeline-row right">
+            <div class="timeline-badge">02</div>
+            <article class="timeline-card" style="--step-accent:#d97706">
+              <h3>Pick Your Neural Voice</h3>
+              <p>Filter 300+ natural male and female voices by language or accent, tap Preview to hear them live, and tune speed, pitch, or volume.</p>
+            </article>
+          </div>
+
+          <div class="timeline-row left">
+            <article class="timeline-card" style="--step-accent:#15803d">
+              <h3>Listen Live with Highlighting</h3>
+              <p>Press Play to follow along sentence by sentence in Book Reader, jump between chapters, and keep playback flowing with the persistent mini-player.</p>
+            </article>
+            <div class="timeline-badge">03</div>
+          </div>
+
+          <div class="timeline-row right">
+            <div class="timeline-badge">04</div>
+            <article class="timeline-card" style="--step-accent:#1a1615">
+              <h3>Save &amp; Export MP3 Locally</h3>
+              <p>Keep your generated speech blocks organized in My Projects, rename or bookmark favorites, and export clean MP3 files to any app in one tap.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Google Play Reviews Marquee (UPFORA Signature #reviews) -->
+    <section id="reviews" class="section section-white">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Early Listener Reviews</span>
+          <h2>Rated 5.0 ★ on Google Play</h2>
+          <p>Real feedback from early Android users listening with SaySpeech.</p>
         </div>
       </div>
 
-      <div class="faq-item">
-        <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-2">
-          <span>Can I adjust voice speed, pitch, and export MP3s?</span>
-          <span class="icon">+</span>
-        </button>
-        <div id="faq-2" class="faq-body" hidden>
-          Yes. You can customize voice speed, pitch, and volume before generating audio, and save or share your MP3 recordings directly from the app.
+      <div class="marquee-mask reveal" aria-label="Google Play user reviews">
+        <div class="marquee-track">
+          <!-- Set 1 -->
+          <article class="review-card">
+            <div class="review-top">
+              <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-chip">Productivity</span>
+            </div>
+            <p class="review-quote">"This is so nice, makes my work more easier. Waiting for such apps."</p>
+            <div class="review-foot">
+              <span class="review-author">Reema Choudhary</span>
+              <span class="review-verified">Google Play &#10003;</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-chip">Voice Quality</span>
+            </div>
+            <p class="review-quote">"An exceptional text-to-speech experience! The voices are remarkably natural, the pronunciation is impressively articulate, and the overall audio quality is splendid."</p>
+            <div class="review-foot">
+              <span class="review-author">Kavish Bansal</span>
+              <span class="review-verified">Google Play &#10003;</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-chip">Daily Reader</span>
+            </div>
+            <p class="review-quote">"GREAT APP, loved using it."</p>
+            <div class="review-foot">
+              <span class="review-author">Gaurav Garg</span>
+              <span class="review-verified">Google Play &#10003;</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-top">
+              <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-chip">Helpful Tool</span>
+            </div>
+            <p class="review-quote">"Very helpful app."</p>
+            <div class="review-foot">
+              <span class="review-author">Aish O&#286;</span>
+              <span class="review-verified">Google Play &#10003;</span>
+            </div>
+          </article>
+
+          <!-- Set 2 (duplicate for seamless CSS marquee loop) -->
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-chip">Productivity</span>
+            </div>
+            <p class="review-quote">"This is so nice, makes my work more easier. Waiting for such apps."</p>
+            <div class="review-foot">
+              <span class="review-author">Reema Choudhary</span>
+              <span class="review-verified">Google Play &#10003;</span>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-chip">Voice Quality</span>
+            </div>
+            <p class="review-quote">"An exceptional text-to-speech experience! The voices are remarkably natural, the pronunciation is impressively articulate, and the overall audio quality is splendid."</p>
+            <div class="review-foot">
+              <span class="review-author">Kavish Bansal</span>
+              <span class="review-verified">Google Play &#10003;</span>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-chip">Daily Reader</span>
+            </div>
+            <p class="review-quote">"GREAT APP, loved using it."</p>
+            <div class="review-foot">
+              <span class="review-author">Gaurav Garg</span>
+              <span class="review-verified">Google Play &#10003;</span>
+            </div>
+          </article>
+
+          <article class="review-card" aria-hidden="true">
+            <div class="review-top">
+              <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="review-chip">Helpful Tool</span>
+            </div>
+            <p class="review-quote">"Very helpful app."</p>
+            <div class="review-foot">
+              <span class="review-author">Aish O&#286;</span>
+              <span class="review-verified">Google Play &#10003;</span>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="faq-item">
-        <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-3">
-          <span>How can I reach support?</span>
-          <span class="icon">+</span>
-        </button>
-        <div id="faq-3" class="faq-body" hidden>
-          Email our team anytime at <a href="mailto:support@upfora.com">support@upfora.com</a>.
+    <!-- 2-Column FAQ Grid (UPFORA Signature #faq, synced with FAQPage JSON-LD) -->
+    <section id="faq" class="section">
+      <div class="container-md">
+        <div class="section-head reveal">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2>Everything You Need to Know</h2>
+          <p>Quick, transparent answers about supported formats, voices, MP3 export, and privacy.</p>
+        </div>
+
+        <div class="faq-grid reveal">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="true" aria-controls="faq-1">
+              <span>Which document formats can SaySpeech read aloud?</span>
+              <span class="faq-icon">&minus;</span>
+            </button>
+            <div id="faq-1" class="faq-body">
+              SaySpeech imports PDF, EPUB, TXT, and Markdown (MD) files directly from your Android device. It automatically detects chapters, cleans formatting, highlights text as it speaks, and remembers your reading position.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-2">
+              <span>Is SaySpeech free and do I need an account?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div id="faq-2" class="faq-body" hidden>
+              Yes. SaySpeech is free on Google Play and includes Guest Mode so you can start previewing voices, importing PDFs or EPUBs, and generating MP3s immediately without signing up. Optional Email or Google sign-in is available anytime in Profile.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-3">
+              <span>How many languages and voices are included?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div id="faq-3" class="faq-body" hidden>
+              SaySpeech offers 300+ natural male and female neural voices across 50+ languages and accents — including English (US, UK, India, Australia), Hindi, Spanish, Portuguese, Arabic, French, German, Japanese, Korean, and Indonesian.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-4">
+              <span>Can I export generated speech as an MP3 file?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div id="faq-4" class="faq-body" hidden>
+              Yes. In Text to Speech Studio you can write or paste scripts across multiple speech blocks, customize speed, pitch, and volume, merge blocks into a single MP3 file, and share or export it directly to other apps.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-5">
+              <span>Are my imported books, PDFs, and MP3s private?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div id="faq-5" class="faq-body" hidden>
+              Your library, custom covers, reading progress, and saved MP3 files stay stored locally on your device. An internet connection is required to synthesize speech: the text being spoken is sent over encrypted HTTPS to an online voice service to generate audio in real time. See our <a href="/privacy.html">Privacy Policy</a>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-6">
+              <span>Can I open PDFs or share text from other apps?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div id="faq-6" class="faq-body" hidden>
+              Yes. Starting in version 1.0.1, you can choose "Open with SaySpeech" on PDF, EPUB, TXT, or Markdown files from Files, WhatsApp, or email — or share selected web text straight into SaySpeech Studio.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-7">
+              <span>Can I adjust reading speed, pitch, and volume?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div id="faq-7" class="faq-body" hidden>
+              Yes. Fine-tune voice speed, pitch, and volume before generating audio in Studio, and switch live playback speed anytime in Book Reader or My Projects.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" data-faq-trigger aria-expanded="false" aria-controls="faq-8">
+              <span>How do I contact support or delete my account?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div id="faq-8" class="faq-body" hidden>
+              Email our team anytime at <a href="mailto:garvgyanani@upfora.in">garvgyanani@upfora.in</a> or submit a permanent deletion request via our <a href="/delete-account.html">Account Deletion page</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pre-Footer Glass CTA Band (UPFORA Signature) -->
+    <section class="prefooter">
+      <div class="container-md">
+        <div class="glass-banner reveal">
+          <div>
+            <span class="green-pill">&#10003; Built by UPFORA &middot; Direct Engineering Support</span>
+            <h3>Built with care by the UPFORA engineering team</h3>
+            <p>Have a feature request, language suggestion, or bug report? Reach us directly — your feedback shapes every SaySpeech update.</p>
+          </div>
+          <a class="btn btn-secondary" href="mailto:garvgyanani@upfora.in">garvgyanani@upfora.in</a>
+        </div>
+
+        <div class="closing-cta reveal">
+          <h2>Ready to Turn Anything You Read Into Natural Audio?</h2>
+          <p>Download SaySpeech free on Google Play and start listening in seconds — no account required.</p>
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.upfora.sayspeech" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+              Download on Google Play
+            </a>
+            <a class="btn btn-secondary" href="https://www.upfora.in/" target="_blank" rel="noopener noreferrer">Visit UPFORA &nearr;</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap footer-row">
-      <div>&copy; 2026 UPFORA &middot; SaySpeech</div>
-      <div class="footer-links">
-        <a href="#features">Features</a>
-        <a href="#faq">FAQ</a>
-        <a href="mailto:support@upfora.com">support@upfora.com</a>
+  <!-- UPFORA-Style Trust Strip + 4-Column Footer -->
+  <footer class="site-footer">
+    <div class="trust-bar">
+      <div class="trust-bar-inner">
+        <span><span class="stars" style="font-size:13px">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <strong>5.0/5</strong> on Google Play</span>
+        <span>&middot;</span>
+        <span><strong>300+</strong> Neural AI Voices</span>
+        <span>&middot;</span>
+        <span><strong>50+</strong> Languages</span>
+        <span>&middot;</span>
+        <span><strong>PDF, EPUB, TXT &amp; MD</strong> Reader</span>
+        <span>&middot;</span>
+        <span><span style="color:#16a34a">&#9679;</span> <strong>On-Device Privacy</strong></span>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand-link" href="/">
+          <img class="brand-icon" src="/assets/app-icon-512.png" alt="SaySpeech icon" width="32" height="32" loading="lazy" />
+          <span>SaySpeech</span>
+        </a>
+        <p>AI Text-to-Speech Studio and PDF/EPUB Book Reader for Android, crafted by UPFORA for fast, private, natural-sounding listening.</p>
+        <div class="footer-badge">&#10003; Free Guest Mode &middot; On-Device MP3s</div>
+        <div class="footer-contact">
+          <a href="mailto:garvgyanani@upfora.in">garvgyanani@upfora.in</a>
+          <a href="https://www.upfora.in/" target="_blank" rel="noopener noreferrer" style="color:var(--tc-muted);font-weight:400">upfora.in</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Capabilities</h4>
+        <ul>
+          <li><a href="/pdf-to-audio.html">PDF &amp; EPUB to Audio</a></li>
+          <li><a href="/hindi-text-to-speech.html">Hindi &amp; 50+ Languages</a></li>
+          <li><a href="/text-to-mp3.html">Text to MP3 Studio</a></li>
+          <li><a href="#screenshots">App Screenshots</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#use-cases">Use Cases</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#reviews">Play Store Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal &amp; UPFORA</h4>
+        <ul>
+          <li><a href="https://play.google.com/store/apps/details?id=com.upfora.sayspeech" target="_blank" rel="noopener noreferrer">Google Play Store &nearr;</a></li>
+          <li><a href="/privacy.html">Privacy Policy</a></li>
+          <li><a href="/privacy.html#terms">Terms of Service</a></li>
+          <li><a href="/delete-account.html">Delete Account</a></li>
+          <li><a href="https://www.upfora.in/" target="_blank" rel="noopener noreferrer">UPFORA Studio &nearr;</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2026 UPFORA &middot; SaySpeech (<code>com.upfora.sayspeech</code>). All rights reserved.</div>
+      <div class="footer-bottom-links">
+        <a href="/privacy.html">Privacy</a>
+        <a href="/privacy.html#terms">Terms</a>
+        <a href="/delete-account.html">Delete Account</a>
+        <a href="mailto:garvgyanani@upfora.in">Support</a>
       </div>
     </div>
   </footer>
 
-  <script src="app.js" defer></script>
+  <!-- Screenshot Lightbox -->
+  <div id="shotLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="App screenshot preview" hidden>
+    <div class="lightbox-dialog">
+      <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close preview">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <span id="lightboxCaption"></span>
+        <a class="btn btn-nav" style="padding:8px 14px;font-size:12px" href="https://play.google.com/store/apps/details?id=com.upfora.sayspeech" target="_blank" rel="noopener noreferrer">Get App</a>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="scrollTopFab" class="scroll-top-fab" aria-label="Scroll to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="/app.js" defer></script>
 </body>
 </html>

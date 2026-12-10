@@ -73,6 +73,10 @@ button {
   cursor: pointer;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 /* Top Scroll Progress Bar */
 .scroll-progress {
   position: fixed;
